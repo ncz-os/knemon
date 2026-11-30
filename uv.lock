@@ -856,7 +856,7 @@ wheels = [
 
 [[package]]
 name = "mnemos-core"
-version = "7.3.2"
+version = "7.3.3"
 source = { editable = "../mnemos-core" }
 dependencies = [
     { name = "anyio" },
